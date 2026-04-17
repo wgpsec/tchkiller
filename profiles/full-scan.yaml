@@ -1,0 +1,3 @@
+name: 全量扫描
+description: 不排除任何漏洞类型（靶场测试用）
+exclude_vulns: []

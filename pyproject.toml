@@ -1,0 +1,23 @@
+[project]
+name = "tchkiller"
+version = "1.0.0"
+description = "AI penetration testing agent powered by claude-agent-sdk"
+requires-python = ">=3.11"
+dependencies = [
+    "claude-agent-sdk",
+    "mcp",
+    "pyyaml",
+    "requests",
+]
+
+[project.optional-dependencies]
+dev = [
+    "ruff",
+    "mypy",
+]
+
+[project.scripts]
+tchkiller = "main:main"
+
+[tool.uv]
+index-url = "https://mirrors.aliyun.com/pypi/simple/"

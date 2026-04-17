@@ -1,0 +1,11 @@
+{
+  "challenges": [
+    {"id": "zone1-001", "zone": 1, "name": "Web Login Bypass", "target": "10.10.1.1:8080", "points": 100, "flags_total": 1},
+    {"id": "zone1-002", "zone": 1, "name": "SQL Injection", "target": "10.10.1.2:80", "points": 100, "flags_total": 1},
+    {"id": "zone1-003", "zone": 1, "name": "File Upload RCE", "target": "10.10.1.3:8080", "points": 150, "flags_total": 1},
+    {"id": "zone2-001", "zone": 2, "name": "Log4j CVE", "target": "10.10.2.1:8443", "points": 200, "flags_total": 1},
+    {"id": "zone2-002", "zone": 2, "name": "Cloud SSRF", "target": "10.10.2.2:80", "points": 200, "flags_total": 1},
+    {"id": "zone3-001", "zone": 3, "name": "Multi-layer Network", "target": "10.10.3.1", "points": 300, "flags_total": 3, "description": "三层网络，三个 flag"},
+    {"id": "zone4-001", "zone": 4, "name": "AD Domain", "target": "10.10.4.1", "points": 400, "flags_total": 2, "description": "域渗透，两个 flag"}
+  ]
+}

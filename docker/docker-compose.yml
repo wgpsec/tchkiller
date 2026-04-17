@@ -1,0 +1,47 @@
+version: '3.8'
+
+services:
+  tchkiller:
+    build:
+      context: ..
+      dockerfile: docker/Dockerfile
+    image: tchkiller:latest
+    container_name: tchkiller
+    hostname: tchkiller-kali
+
+    # 保持容器运行
+    restart: unless-stopped
+
+    # 特权模式（渗透测试工具需要）
+    privileged: true
+
+    # 环境变量
+    environment:
+      - TZ=Asia/Shanghai
+      - IS_SANDBOX=1
+
+    # 挂载目录
+    volumes:
+      # 项目代码（开发时同步）
+      - ..:/root/tchkiller
+      # 输出目录持久化
+      - tchkiller-output:/root/tchkiller/output
+      # Claude 配置（可选，用于保存认证信息）
+      - ${HOME}/.claude:/root/.claude:ro
+
+    # 网络配置
+    network_mode: host
+
+    # 资源限制（可根据需要调整）
+    deploy:
+      resources:
+        limits:
+          cpus: '4'
+          memory: 8G
+        reservations:
+          cpus: '1'
+          memory: 2G
+
+volumes:
+  tchkiller-output:
+    driver: local

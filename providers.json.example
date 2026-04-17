@@ -1,0 +1,27 @@
+{
+  "_comment": "tchkiller API Provider 配置 — 支持多个 provider，按顺序 failover",
+  "providers": [
+    {
+      "name": "minimax-1",
+      "base_url": "https://api.minimaxi.com/anthropic",
+      "api_key": "sk-cp-",
+      "models": {
+        "sonnet": "MiniMax-M2.7-highspeed",
+        "haiku": "MiniMax-M2.7-highspeed",
+        "opus": "MiniMax-M2.7-highspeed",
+        "judge": "MiniMax-M2.7-highspeed"
+      }
+    },
+    {
+      "name": "minimax-2",
+      "base_url": "https://api.minimaxi.com/anthropic",
+      "api_key": "sk-cp-",
+      "models": {
+        "sonnet": "MiniMax-M2.7-highspeed",
+        "haiku": "MiniMax-M2.7-highspeed",
+        "opus": "MiniMax-M2.7-highspeed",
+        "judge": "MiniMax-M2.7-highspeed"
+      }
+    }
+  ]
+}

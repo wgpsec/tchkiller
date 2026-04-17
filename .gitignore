@@ -1,0 +1,16 @@
+**/.DS_Store
+/assets/Temp
+qa.md
+upload.sh
+zip.sh
+__pycache__
+output
+log*.txt
+.claude/skills
+providers.json
+providers.json.bak*
+providers.json.test*
+providers.json.prod*
+vulndb.sqlite
+tchkiller-deploy.zip
+*.txt

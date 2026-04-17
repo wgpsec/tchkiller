@@ -1,0 +1,33 @@
+# tchkiller 配置文件
+
+# 目标设置 (也可通过命令行参数覆盖)
+target: ""
+
+# 授权范围 — 只测试这些目标
+scope:
+  # - testfire.net
+  # - "*.testfire.net"
+  # - 192.168.1.0/24
+
+# 模型配置
+model: sonnet          # 主模型: sonnet | opus | haiku
+max_turns: 100         # 最大对话轮次
+max_budget_usd: 5.0    # 最大费用限制 (USD)
+thinking_tokens: 10000 # Thinking 预算
+
+# 代理设置 (比赛网络可能需要)
+# proxy:
+#   http: http://127.0.0.1:7890
+#   https: http://127.0.0.1:7890
+
+# 赛区模式
+# mode: src_hunt      # src_hunt | cve_cloud | network | domain | auto
+
+# 字典路径 (目录爆破)
+wordlists:
+  common: /usr/share/wordlists/dirb/common.txt
+  big: /usr/share/wordlists/dirb/big.txt
+  passwords: /usr/share/wordlists/rockyou.txt
+
+# 投递物仓库路径 (预编译的多平台二进制，后渗透投递用)
+# arsenal_dir: /pentest/arsenal
