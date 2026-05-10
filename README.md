@@ -708,3 +708,28 @@ python3 benchmark/compare.py output/run* --sort efficiency
 # export IS_SANDBOX=1
 # claude --dangerously-skip-permissions
 ```
+
+## WgpSec Agentic Ecosystem
+
+tchkiller is the execution layer of the **WgpSec Agentic Ecosystem** — an autonomous pentest agent powered by structured security knowledge.
+
+```
+┌───────────────────── WgpSec Agentic Ecosystem ─────────────────────┐
+│                                                                     │
+│  Knowledge ➜ Service ➜ Execution ➜ Evaluation                      │
+│                                                                     │
+│  AboutSecurity ──▶ context1337 ──▶ tchkiller ──▶ benchmark-platform │
+│  (Knowledge Base)  (MCP Server)    (this repo)     (CTF Range)     │
+│                                         ▲                           │
+│                                    PoJun (通用求解引擎)              │
+│                                                                     │
+└─────────────────────────────────────────────────────────────────────┘
+```
+
+| Project | Role |
+|---------|------|
+| [AboutSecurity](https://github.com/wgpsec/AboutSecurity) | Structured pentest knowledge base (Skills, Dic, Payload, Vuln) |
+| [context1337](https://github.com/wgpsec/context1337) | MCP Server — turns AboutSecurity into a searchable API for AI agents |
+| [tchkiller](https://github.com/wgpsec/tchkiller) | Autonomous pentest agent with multi-round decision-making and team collaboration |
+| [benchmark-platform](https://github.com/wgpsec/benchmark-platform) | CTF challenge platform for evaluating agent offensive capabilities |
+| PoJun | General-purpose AI problem-solving engine (private) |
